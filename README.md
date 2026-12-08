@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# 🧬 ThyroBiomeAI — Mobile-First Edition
+### *Responsive Clinical Thyroid & Gut-Axis AI Platform with Hardened Auth Callbacks*
 
-First, run the development server:
+<p>
+  <a href="https://thyrobiome-ai.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/LIVE_DEPLOYMENT-Vercel-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Deployment" />
+  </a>
+  <a href="https://github.com/AdeepMohamed/Thyrobiomeai">
+    <img src="https://img.shields.io/badge/BASE_REPO-Thyrobiomeai-1E293B?style=for-the-badge&logo=github" alt="Base Repo" />
+  </a>
+  <img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Prisma_%2B_Neon-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
+</p>
+
+**Updated deployment branch of [ThyroBiomeAI](https://github.com/AdeepMohamed/Thyrobiomeai) featuring mobile-responsive patient/clinician dashboards and hardened NextAuth safe-redirect authentication callbacks.**
+
+</div>
+
+---
+
+## 🔄 What's Refined in This Edition
+
+- **Mobile-Responsive Clinical UI**: Optimized responsive layouts across `/patient/*` (`dashboard`, `analysis`, `diet-plan`, `gut-health`, `lifestyle`, `report/upload`, `report/review`) and `/admin/*` (`dashboard`, `alerts`, `analytics`, `patients`).
+- **Hardened Auth Redirects**: Added safe-redirect validation callbacks in NextAuth (`fix(auth): add safe redirect callback`) to prevent open-redirect vulnerabilities during sign-in flows.
+- **Full Clinical Stack Preserved**: Retains deterministic safety engine (`src/lib/medical/safety.ts`), lab parser (`src/lib/extraction/lab-parser.ts`), Grok 3 analysis, Vercel Blob uploads, Prisma + Neon PostgreSQL, and Vitest test coverage.
+
+---
+
+## 🚀 Local Setup
 
 ```bash
+git clone https://github.com/AdeepMohamed/ThyrobiomeAi-1.git
+cd ThyrobiomeAi-1
+npm install
+npx prisma generate
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+<div align="center">
+  <sub>Built by <a href="https://github.com/AdeepMohamed">Adeep Mohamed P</a> • <a href="https://thyrobiome-ai.vercel.app">Live v2 App</a></sub>
+</div>
